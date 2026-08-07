@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Old prototype and tunnel files
+.gradio/
+cloudflared*
+streamlit.log
+streamlit_*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Dashboard-generated outputs
+Dashboard/Outputs/
+
+# Large or unnecessary raw data files
+Dataset/train.csv
+Dataset/validation.csv
+Dataset/test.csv
+
+# Large trained model files
+Models/*.pth

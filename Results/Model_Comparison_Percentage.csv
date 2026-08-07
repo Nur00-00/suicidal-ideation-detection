@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,Best Epoch,Training Time (seconds)
+DistilBERT,97.16,96.34,97.66,97.0,99.51,1,936.85
+BiLSTM,91.93,92.52,90.11,91.3,97.53,3,26.72
+Hybrid DistilBERT-BiLSTM,96.64,95.31,97.66,96.47,99.37,1,1041.43

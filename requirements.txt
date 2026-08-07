@@ -1,0 +1,10 @@
+
+streamlit
+transformers
+torch
+huggingface_hub
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn

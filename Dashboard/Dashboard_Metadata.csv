@@ -1,0 +1,2 @@
+Dashboard Name,Selected Model,Maximum Sequence Length,Accuracy,Precision,Recall,F1-score,ROC-AUC,Intended Use,Clinical Tool
+Suicidal Ideation Detection Platform,DistilBERT,256,0.9716,0.9634,0.9766,0.97,0.9951,Academic research and demonstration,No

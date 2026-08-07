@@ -1,0 +1,9 @@
+Item,Path,Required,Exists,Size (MB)
+Streamlit application,Dashboard/app.py,Yes,True,0.0
+Sample upload CSV,Dashboard/Sample_Reddit_Posts.csv,Recommended,True,0.0
+DistilBERT model,Models/DistilBERT_Model.pth,Yes,True,255.45
+Model comparison results,Results/Model_Comparison_Percentage.csv,Yes,True,0.0
+Dependencies,requirements.txt,Yes,True,0.0
+Documentation,README.md,Yes,True,0.0
+Streamlit configuration,.streamlit/config.toml,Recommended,True,0.0
+Git exclusions,.gitignore,Recommended,True,0.0
